@@ -1,3 +1,5 @@
+Built as a learning project to explore the retrieval-precision/generation-groundedness tradeoffs in RAG.
+
 # RAG Demo — PDF Question Answering
 
 A minimal retrieval-augmented generation (RAG) pipeline that answers questions
@@ -40,7 +42,7 @@ is the point, not the code.
 Requires Python 3.10+ and an OpenAI API key with billing enabled.
 
 ```bash
-git clone <this-repo>
+git clone <https://github.com/BerlynDev/rag-from-primitives>
 cd RAG-demo
 
 python3 -m venv .venv
@@ -48,7 +50,7 @@ source .venv/bin/activate         # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
 cp .env.example .env              # then edit .env and set OPENAI_API_KEY
-mkdir -p data && cp <your.pdf> data/
+mkdir -p data && cp <book.pdf> data/
 
 python ingest.py                  # one-time per corpus change
 python ask.py                     # interactive question loop
