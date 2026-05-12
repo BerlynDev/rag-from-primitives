@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Vector DB (rebuildable from PDFs)
+chroma_db/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
