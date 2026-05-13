@@ -43,7 +43,7 @@ Requires Python 3.10+ and an OpenAI API key with billing enabled.
 
 ```bash
 git clone <https://github.com/BerlynDev/rag-from-primitives>
-cd RAG-demo
+cd rag-from-primitives
 
 python3 -m venv .venv
 source .venv/bin/activate         # Windows: .venv\Scripts\activate
